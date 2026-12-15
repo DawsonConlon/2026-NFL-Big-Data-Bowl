@@ -1,0 +1,14 @@
+# Raw Kaggle data files too large for GitHub (>100 MB per-file limit).
+# Download these from the NFL Big Data Bowl competition page on Kaggle
+# and place them in data/ to reproduce the full analysis:
+#   player_play.csv        (~147 MB)
+#   game_tracking_2023.csv (~336 MB)
+#   game_tracking_2024.csv (~718 MB)
+#   game_tracking_2025.csv (~1 GB)
+data/player_play.csv
+data/game_tracking_2023.csv
+data/game_tracking_2024.csv
+data/game_tracking_2025.csv
+
+# Hadoop checksum sidecar files created by dbfs copies
+*.crc
